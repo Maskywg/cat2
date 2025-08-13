@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的貓咪小世界</title>
+    <!-- 引入 Tailwind CSS CDN 以便快速美化頁面 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 使用 Google Fonts 的 Inter 字體 */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-indigo-50 font-sans antialiased">
+
+    <!-- 頁面主要容器，使用 flexbox 讓內容垂直置中 -->
+    <div class="flex min-h-screen items-center justify-center p-4">
+        <!-- 內容卡片，包含圓角、陰影和內邊距 -->
+        <div class="bg-white p-8 md:p-12 rounded-3xl shadow-2xl max-w-4xl w-full">
+
+            <!-- 網頁主標題 -->
+            <header class="text-center mb-8 md:mb-12">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-indigo-900">我的貓咪小世界</h1>
+                <p class="text-lg md:text-xl text-indigo-600 mt-2">一起來認識我家最可愛的毛小孩！</p>
+            </header>
+
+            <!-- 貓咪照片和基本資訊區塊 -->
+            <section class="grid md:grid-cols-2 gap-8 items-center">
+                <!-- 貓咪照片，已更新為本地路徑 -->
+                <div class="flex justify-center">
+                    <img
+                        src="images/kitty-photo.png"
+                        alt="貓咪的照片"
+                        class="w-full h-auto max-w-sm rounded-2xl shadow-lg border-4 border-white transform transition-transform hover:scale-105"
+                    />
+                </div>
+
+                <!-- 貓咪資訊列表 -->
+                <div class="space-y-4 text-gray-700">
+                    <h2 class="text-3xl font-bold text-indigo-800">認識我家貓咪：[貓咪名字]</h2>
+                    <p class="text-xl leading-relaxed">
+                        <span class="font-semibold text-indigo-700">姓名：</span> [貓咪名字]
+                    </p>
+                    <p class="text-xl leading-relaxed">
+                        <span class="font-semibold text-indigo-700">性別：</span> [公/母]
+                    </p>
+                    <p class="text-xl leading-relaxed">
+                        <span class="font-semibold text-indigo-700">年齡：</span> [請填寫貓咪年齡，例如：2歲]
+                    </p>
+                    <p class="text-xl leading-relaxed">
+                        <span class="font-semibold text-indigo-700">品種：</span> [請填寫貓咪品種，例如：米克斯、英國短毛貓]
+                    </p>
+                    <p class="text-xl leading-relaxed">
+                        <span class="font-semibold text-indigo-700">個性：</span> [請用三到五個詞形容貓咪的個性，例如：愛撒嬌、貪吃、好奇、獨立]
+                    </p>
+                </div>
+            </section>
+
+            <!-- 貓咪最喜歡做的事區塊 -->
+            <section class="mt-12">
+                <h2 class="text-3xl font-bold text-indigo-800 mb-4 text-center">他最喜歡做的事</h2>
+                <ul class="list-none space-y-3 text-lg text-gray-700 text-center md:text-left">
+                    <li class="flex items-center justify-center md:justify-start">
+                        <span class="text-2xl mr-2">🐾</span> 睡覺 — 尤其是窩在[請填寫貓咪最愛的睡覺地點，例如：我的枕頭旁邊、窗邊的太陽椅上]。
+                    </li>
+                    <li class="flex items-center justify-center md:justify-start">
+                        <span class="text-2xl mr-2">🎾</span> 玩玩具 — 他對[請填寫貓咪最愛的玩具，例如：逗貓棒、小球、紙箱]情有獨鍾！
+                    </li>
+                    <li class="flex items-center justify-center md:justify-start">
+                        <span class="text-2xl mr-2">🍤</span> 吃點心 — 只要聽到[請填寫最愛的零食，例如：肉泥]的聲音，他就會立刻出現！
+                    </li>
+                    <li class="flex items-center justify-center md:justify-start">
+                        <span class="text-2xl mr-2">☀️</span> [其他喜歡的事] — [例如：看窗外的鳥、在沙發上曬太陽]。
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 頁腳版權資訊 -->
+            <footer class="mt-12 text-center text-gray-500 text-sm">
+                &copy; 2025 [你的名字]. All Rights Reserved.
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
